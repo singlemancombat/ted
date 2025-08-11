@@ -1,0 +1,8 @@
+# Go
+bin/
+coverage.out
+# Editors
+.idea/
+.vscode/
+# OS
+.DS_Store
